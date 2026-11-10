@@ -20,3 +20,5 @@ Por ello, proponemos desarrollar un sistema web que permita consultar medicament
 1. Mantener una comunicación constante y respetuosa entre los integrantes del equipo.
 2. Cumplir con las actividades y entregas en las fechas establecidas.
 3. Revisar los cambios de los compañeros antes de aprobarlos e integrarlos al repositorio.
+
+- [G5-2] Actualización para la funcionalidad de búsqueda de medicamentos.
