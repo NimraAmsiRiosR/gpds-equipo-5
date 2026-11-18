@@ -26,3 +26,4 @@ Por ello, proponemos desarrollar un sistema web que permita consultar medicament
 
 Se actualiza el README para la disponibilidad de los medicamentos 
 - [G5-2] Actualización para la funcionalidad de búsqueda de medicamentos.
+- [G5-6] Actualización para modificar o reagendar una cita médica.
