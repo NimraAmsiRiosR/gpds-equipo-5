@@ -348,6 +348,7 @@ document.getElementById('formCita').addEventListener('submit', function(e){
     alert('Selecciona un horario disponible.');
   }
 });
+    // G5-3: Permitir cancelar una cita médica.
 </script>
 
 <?php include 'includes/footer.php'; ?>
