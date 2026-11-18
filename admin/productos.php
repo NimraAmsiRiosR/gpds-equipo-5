@@ -1,6 +1,6 @@
 <?php
 include '_top.php';
-// G5-12 Mostrar los precios y descripciones de los medicamentos de forma mas clara
+// G5-12: Mostrar los precios y descripciones de los medicamentos.
 $uploadDirAbs = __DIR__ . '/../uploads/productos/';
 $uploadDirDb = 'uploads/productos/';
 if (!is_dir($uploadDirAbs)) {
