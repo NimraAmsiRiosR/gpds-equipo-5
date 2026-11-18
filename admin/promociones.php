@@ -62,7 +62,7 @@ if (isset($_GET['activar'])) {
     $pdo->prepare("UPDATE promociones SET activo=1 WHERE id_promocion=?")->execute([$id]);
     $msg = 'Promoción activada correctamente.';
 }
-
+// G5-10: Permitir modificar o eliminar promociones
 if (isset($_GET['eliminar'])) {
     $id = (int)$_GET['eliminar'];
     $pdo->prepare("DELETE FROM promociones WHERE id_promocion=?")->execute([$id]);
