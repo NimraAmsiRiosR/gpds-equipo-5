@@ -286,6 +286,7 @@ function mostrarCamposPromo(){
     document.getElementById('campo_categoria').style.display = tipo === 'categoria' ? 'block' : 'none';
     document.getElementById('campo_producto').style.display = tipo === 'producto' ? 'block' : 'none';
 }
+    // [G5-9] Módulo para registrar nuevas promociones y descuentos
 document.getElementById('tipo_aplicacion').addEventListener('change', mostrarCamposPromo);
 mostrarCamposPromo();
 </script>
