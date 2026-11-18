@@ -2,8 +2,8 @@
 ## Meta
 Una frase: lo que el usuario podrá hacer al terminar el sprint.
 ## Roles del sprint
-Product Owner:
-Scrum Master:
+Product Owner: Nimra Amsi Rios Ruiz
+Scrum Master:Alondra Rodriguez Hernandez
 ## Planeación
 Puntos comprometidos:
 Historias (claves de Jira):
