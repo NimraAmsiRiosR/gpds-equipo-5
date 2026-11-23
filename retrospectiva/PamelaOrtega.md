@@ -1,4 +1,4 @@
-## Restrospectiva individual. Pamela Ortega 
+## Restrospectiva individual-Pamela Ortega 
 
 ## Qué funcionó
 
