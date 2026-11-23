@@ -11,9 +11,9 @@ Esto permitió tener una idea más clara del objetivo de la funcionalidad y de l
 
 ## 2. ¿Qué no funcionó?
 
-Una de las dificultades que tuve durante el proyecto fue no poder terminar todas las actividades asignadas. Por ejemplo, la historia relacionada 
-con **mostrar los precios y las descripciones de los medicamentos de forma más clara** quedó pendiente. Esto me hizo darme cuenta de que necesito organizar 
-mejor mis tiempos y dar seguimiento a las tareas para evitar que algunas funcionalidades queden sin completar.
+Una de las dificultades durante el proyecto fue no poder completar todas las actividades que tenía contempladas. En particular, quedó pendiente la historia **G5-12: Mostrar los precios y descripciones de los medicamentos de forma más clara**. Esta actividad buscaba que los usuarios pudieran visualizar el nombre, precio en pesos mexicanos y descripción de cada medicamento de manera organizada y fácil de comprender.
+
+Esto me hizo darme cuenta de que necesito mejorar la organización de mi tiempo y dar un seguimiento más constante a las historias asignadas para evitar que algunas actividades queden pendientes.
 
 ## 3. Acuerdo / Acción concreta para el próximo proyecto
 
