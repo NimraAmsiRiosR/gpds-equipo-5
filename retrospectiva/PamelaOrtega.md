@@ -1,4 +1,4 @@
-## Individuo restrospectiva-Pamela Ortega
+## Retrospectiva Individual -Pamela Ortega
 
 ## Qué funcionó
 Trabajar con las historias asignadas en Jira y utilizar GitHub me ayudó a organizar mejor mis 
