@@ -6,7 +6,7 @@ $uploadDirDb = 'uploads/productos/';
 if (!is_dir($uploadDirAbs)) {
     mkdir($uploadDirAbs, 0777, true);
 }
-
+// G5-5: Agregar filtros al catalogo para encontrar medicamentos por categoria
 function subirImagenProducto($campo, $uploadDirAbs, $uploadDirDb, &$error) {
     if (!isset($_FILES[$campo]) || $_FILES[$campo]['error'] === UPLOAD_ERR_NO_FILE) {
         return null;
